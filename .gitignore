@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Data & Models (large/local)
+data/raw/*.csv
+data/processed/
+models/*.joblib
+models/*.json
+
+# Reports & Logs
+reports/*.png
+*.log
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+.env
